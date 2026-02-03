@@ -1,3 +1,7 @@
+## Project Information
+
+This project is essentially trying to be a search engine for Kalshi (https://kalshi.com).
+
 ## Tech Stack
 
 - Bun, Next.js, BetterAuth, PostgreSQL
